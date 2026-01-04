@@ -26,6 +26,12 @@
         "path": "./themes/dark_modern.json"
       },
       {
+        "id": "Songchung-i (Caterpillar)",
+        "label": "Songchung-i (Caterpillar)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/songchungi_dark.json"
+      },
+      {
         "id": "Default Light+",
         "label": "%lightPlusColorThemeLabel%",
         "uiTheme": "vs",
